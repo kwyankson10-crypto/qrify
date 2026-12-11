@@ -1,5 +1,9 @@
 # QRify — QR code generator
 
+<img src="docs/flyer.png" alt="qrify flyer" width="420">
+
+**[Download the Android APK](https://github.com/kwyankson10-crypto/qrify/releases/latest)**
+
 Clean slate/blue QR code generator.
 
 ## Features
